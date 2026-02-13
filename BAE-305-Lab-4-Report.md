@@ -277,14 +277,3 @@ This experiment introduced fundamental microcontroller concepts including digita
 
 Understanding these concepts is essential for embedded systems design, sensor integration, and real-world automation applications.
 
----
-
-# Figures
-
-*(Insert all required pictures and schematics here with proper captions)*
-
-Example:
-
-![PWM Oscilloscope Screenshot](insert_image_here.png)
-
-*Figure X. PWM Signal Observed on Oscilloscope*
