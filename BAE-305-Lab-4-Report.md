@@ -1,6 +1,5 @@
 # Lab 4 – The Brain: Microcontrollers
 
-**Course:** BAE 305  
 **Group Members:** Bailey DiOrio, Eva Collins  
 **Date Submitted:** February 23rd, 2026 
 
