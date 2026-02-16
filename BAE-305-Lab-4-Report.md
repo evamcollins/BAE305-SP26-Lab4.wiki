@@ -176,7 +176,7 @@ Maximum value detected: 1007
 ```cpp
 int lightValue = analogRead(A0);
 
-if(lightValue < ______){
+if(sensorValue < 500){
   digitalWrite(13, HIGH);
 }
 else{
@@ -191,7 +191,7 @@ Threshold value used: ______
 ## Discussion Questions – Part 3
 
 **a. Does LED turn on immediately when blocking light?**  
-There is a very small delay due to program execution time and ADC conversion, but it appears nearly instantaneous.
+There is a very small delay due, but it appears nearly instantaneous.
 
 **b. Does LED turn off immediately when light is restored? Why?**  
 Yes, with minimal delay. The small delay is due to sensor response time and loop execution speed.
@@ -230,7 +230,7 @@ analogWrite(9, mappedValue);
 
 ## Oscilloscope Observations
 
-As potentiometer was turned:
+As the potentiometer was turned:
 
 - Duty cycle increased with higher mapped value.
 - Pulse width increased while frequency remained constant.
@@ -272,7 +272,7 @@ All systems performed as expected, confirming correct wiring, programming, and u
 
 # Conclusion
 
-This experiment introduced fundamental microcontroller concepts including digital output control, analog-to-digital conversion, conditional logic, and pulse width modulation. The Arduino UNO successfully executed all programmed tasks, and experimental observations matched theoretical expectations.
+This experiment introduced fundamental microcontroller concepts, including digital output control, analog-to-digital conversion, conditional logic, and pulse width modulation. The Arduino UNO successfully executed all programmed tasks, and experimental observations matched theoretical expectations.
 
 Understanding these concepts is essential for embedded systems design, sensor integration, and real-world automation applications.
 
