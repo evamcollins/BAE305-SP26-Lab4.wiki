@@ -166,8 +166,8 @@ As the potentiometer increases delay time, the refresh rate slows. As delay decr
 
 ## Analog Values
 
-Minimum value detected (bright light): ______  
-Maximum value detected (dark): ______  
+Minimum value detected: 174  
+Maximum value detected: 1007  
 
 ---
 
