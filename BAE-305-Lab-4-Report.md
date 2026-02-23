@@ -5,7 +5,7 @@
 
 ---
 
-# Introduction / Summary
+# Introduction
 
 The purpose of this laboratory experiment was to learn the fundamentals of microcontrollers using the Arduino UNO (RedBoard) platform. The lab introduced programming in the Arduino IDE, digital and analog input/output, pulse width modulation (PWM), and sensor-based control using a potentiometer and photoresistor.
 
