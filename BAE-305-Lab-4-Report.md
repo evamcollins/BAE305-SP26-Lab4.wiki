@@ -35,7 +35,7 @@ Throughout the lab, an LED was first programmed to blink, then controlled using 
 ## Procedure
 
 1. Connected the RedBoard to the computer.  
-2. Selected **Arduino UNO** and correct COM port in Arduino IDE.  
+2. Selected Arduino UNO and correct COM port in Arduino IDE.  
 3. Opened and uploaded the Blink example program.  
 4. Connected LED and 330 Ω resistor in series to pin 13.  
 5. Observed LED blinking behavior.  
