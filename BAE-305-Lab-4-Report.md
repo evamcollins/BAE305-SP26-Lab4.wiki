@@ -13,7 +13,7 @@ Throughout the lab, an LED was first programmed to blink, then controlled using 
 
 ---
 
-# Methods / Tests
+# Methods
 
 ## Equipment and Components
 
