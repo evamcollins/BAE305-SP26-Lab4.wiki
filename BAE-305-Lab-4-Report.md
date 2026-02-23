@@ -293,7 +293,8 @@ All circuits functioned as expected:
 
 From this lab, we were able to understand how a microcontroller can control digital inputs and outputs. By programming the board and testing different configurations, we saw how the microcontroller reads input signals (such as button presses) and produces outputs (such as turning on LEDs). This helped answer the main question of how microcontrollers process input signals and use them to control external components.
 
-The results showed that the code directly affects how the hardware behaves. If the wiring or code was incorrect, the circuit did not work as expected. Once corrected, the system performed consistently. This demonstrates how both hardware setup and software logic must work together for the system to function properly. We also learned how timing delays and control structures influence system behavior.
+The results showed that the code directly affects how the hardware behaves. If the wiring or code was incorrect, the circuit did not work as expected. Once corrected, the system performed consistently. This demonstrates how both hardware setup and software logic must work together for the system to function properly. We also learned how timing delays and control structures influence system behavior. 
+
 ---
 
 # Conclusion
