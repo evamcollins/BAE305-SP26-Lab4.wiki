@@ -178,12 +178,12 @@ When the potentiometer increases the delay value, the loop executes more slowly,
 
 Minimum value detected (dark): 174  
 Maximum value detected (bright light): 1007  
-[text](
+
 ![IMG_7234](https://github.com/user-attachments/assets/be77bb4f-8cae-4154-a854-b5f9ed10ce3b)
 ur
 ![IMG_7235](https://github.com/user-attachments/assets/7f8feb05-a812-4137-b47b-804025451dcc)
 l)
-![alt](url)
+
 ---
 
 ## Night-Light Code
