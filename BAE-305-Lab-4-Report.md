@@ -88,7 +88,7 @@ The program turns the LED on and off repeatedly with a specified delay, creating
 - loop(): Executes repeated instructions  
 
 **c. What is the delay when blinking appears constant?**  
-Delay value: ______ milliseconds  
+Delay value: 10 milliseconds  
 
 **d. What field does persistence of vision play a greater role in?**  
 Persistence of vision plays a major role in film, animation, display technology, and LED screen operation, where rapid flashing appears continuous to the human eye.
