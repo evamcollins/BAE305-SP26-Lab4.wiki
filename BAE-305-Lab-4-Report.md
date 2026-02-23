@@ -1,4 +1,4 @@
-![alt](url)# Lab 4 – The Brain: Microcontrollers
+# Lab 4 – The Brain: Microcontrollers
 
 **Group Members:** Bailey DiOrio, Eva Collins  
 **Date Submitted:** February 23rd, 2026  
