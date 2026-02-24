@@ -281,10 +281,10 @@ When the oscilloscope probe was connected to the PWM output pin:
 
 The LED brightness corresponded directly to the average voltage of the PWM signal. Higher duty cycles resulted in higher average voltage and increased brightness.
 
-<img width="250" height="200" alt="IMG_7239" src="https://github.com/user-attachments/assets/9ef2128c-2ae9-43a0-89db-a8ff80c5055c" />
-<img width="250" height="200" alt="IMG_7240" src="https://github.com/user-attachments/assets/946eb0b6-859e-4dee-9dd1-c8a9ddbbd0fd" />
-<img width="250" height="200" alt="IMG_7241" src="https://github.com/user-attachments/assets/cf15e839-6eb9-4833-a837-4231ed89c8bf" />
-<img width="250" height="200" alt="IMG_7242" src="https://github.com/user-attachments/assets/368d73db-1173-4024-8d2b-e49eb39136fe" />
+<img width="300" height="250" alt="IMG_7239" src="https://github.com/user-attachments/assets/9ef2128c-2ae9-43a0-89db-a8ff80c5055c" />
+<img width="300" height="250" alt="IMG_7240" src="https://github.com/user-attachments/assets/946eb0b6-859e-4dee-9dd1-c8a9ddbbd0fd" />
+<img width="300" height="250" alt="IMG_7241" src="https://github.com/user-attachments/assets/cf15e839-6eb9-4833-a837-4231ed89c8bf" />
+<img width="300" height="250" alt="IMG_7242" src="https://github.com/user-attachments/assets/368d73db-1173-4024-8d2b-e49eb39136fe" />
 
 _Figures 11-14: Oscilloscope Observations with varying potentiometer values_
 
