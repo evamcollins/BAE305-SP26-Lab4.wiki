@@ -246,9 +246,9 @@ When the delay time was reduced from 1000ms downward, the blinking frequency inc
 
 ## **Part 2:** 
 
-The potentiometer successfully varied the analog input value read at pin A0.When the potentiometer value increased, the delay time in the LED blinking program increased proportionally, causing the LED to blink more slowly. When the potentiometer was turned toward minimum resistance, the LED blinked rapidly. 
+The potentiometer successfully varied the analog input value read at pin A0. When the potentiometer value increased, the delay time in the LED blinking program increased proportionally, causing the LED to blink more slowly. When the potentiometer was turned toward minimum resistance, the LED blinked rapidly. 
 
-##**Part 3:** 
+## **Part 3:** 
 
 Replacing the potentiometer with a photoresistor voltage divider allowed the Arduino to measure ambient light intensity. Measured analog values were: 
 - Bright Light ~ 1007
